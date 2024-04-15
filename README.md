@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Adharsh-NJ
-- 👀 I’m interested in creating web applications
-- 🌱 I’m currently learning new technologies(Next js)
+- 👀 I’m interested in creating applications on both web and mobile
+- 🌱 I’m currently learning new technologies
 - 💞️ I’m looking to collaborate on an interesting project
 - 📫 How to reach me adharshnj@gmail.com
 
